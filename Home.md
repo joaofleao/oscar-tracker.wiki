@@ -27,7 +27,7 @@ An unofficial movie tracker for the Academy Awards
 
 ## Versions
 
-- 1.0.0 **Alpha Update**
+- [1.0.0 **Alpha-Update**](https://github.com/joaofleao/OscarTracker/wiki/1.0.0---Alpha-Update)
 
 - 2.0.0 **Beta Update**
 
