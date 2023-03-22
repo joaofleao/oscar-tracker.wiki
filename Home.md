@@ -8,9 +8,9 @@ An unofficial movie tracker for the Academy Awards
 
 ## Versions
 
-- [1.0.0 **Alpha-Update**](https://github.com/joaofleao/OscarTracker/wiki/1.0.0---Alpha-Update) (current)
+- [1.0.0 **Alpha-Update**](https://github.com/joaofleao/OscarTracker/wiki/1.0.0---Alpha-Update) 
 
-- [2.0.0 **Beta Update**](https://github.com/joaofleao/OscarTracker/wiki/2.0.0---Beta-Update)
+- [2.0.0 **Beta Update**](https://github.com/joaofleao/OscarTracker/wiki/2.0.0---Beta-Update) (current)
 
 - [3.0.0 **Friends Update**](https://github.com/joaofleao/OscarTracker/wiki/3.0.0---Friends-Update)
 
